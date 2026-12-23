@@ -1,0 +1,13 @@
+template_dir = "templates"
+
+[project]
+name = "ac2"
+sdk_version = "0.13.1"
+game_root = "input"
+
+[entrypoint]
+file_path = "input/default.xex"
+out_directory_path = "generated/default"
+# GOTY media 7A2F4667, version 0.0.0.7
+setjmp_address = 0x831F3020
+longjmp_address = 0x831F2BE0

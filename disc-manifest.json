@@ -1,0 +1,14 @@
+{
+  "title": "Assassin's Creed II",
+  "title_id": "5553083B",
+  "version": "0.0.0.7",
+  "discs": {
+    "1": {
+      "media_id": "7A2F4667",
+      "executables": {
+        "uplaybrowser.xex": "d95817548de1b21556cdc0b49c92975dbc38824289b105db7787ac085c8d2497",
+        "default.xex": "d90e39b34b0a4dd9fd00449d0f0b72acec9eeec236e2d27d3ac201dc1ec64804"
+      }
+    }
+  }
+}
